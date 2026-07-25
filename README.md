@@ -2,7 +2,7 @@
 
 🌐 ## Website Link do projeto online: https://postobom.vercel.app/
 
-📂 ## Repositório: https://github.com//JorgeRamalho/Postobom
+📂 ## Repositório: https://github.com//JorgeRamalho/Postobom.git
 
 💻 ## Tecnologias
 
